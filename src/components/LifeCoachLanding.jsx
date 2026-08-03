@@ -45,14 +45,7 @@ export default function LifeCoachLanding() {
   ];
   return (
     <div className="min-h-screen relative">
-      <div className="fixed inset-0 -z-10 bg-slate-900"
-        style={{
-          backgroundImage: `url(${background})`,
-          backgroundSize: "cover",
-          backgroundPosition: "center-50px",
-          backgroundRepeat: "no-repeat",
-        }}
-      />
+      <div className="fixed inset-0 -z-10 bg-slate-900 bg-cover bg-top lg:bg-center" style={{ backgroundImage: `url(${background})`}}/>
       {/* Header */}
       <header className="sticky top-0 z-50 py-4">
         <div dir="rtl" className="container rounded-2xl bg-white/15 backdrop-blur-xl border border-white/20 shadow-xl">
